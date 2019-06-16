@@ -1,3 +1,5 @@
+This document collection describes how a virtual cloud data center is established and maintained.
+
 # AWS Accounts and Hosting Environments
 
 # Role of AWS Control Tower
