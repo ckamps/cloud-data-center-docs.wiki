@@ -1,3 +1,4 @@
+# Sample Diagram
 
-# Draw.io Embedding Example
+![Diagram](https://github.com/ckamps/cloud-data-center-docs/blob/master/images/account-design.png)
 
